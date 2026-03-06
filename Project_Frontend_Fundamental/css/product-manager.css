@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.header {
+    background: #020617;
+    color: #e5e7eb;
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-title {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.header-menu {
+    display: flex;
+    gap: 24px;
+    font-size: 14px;
+}
+
+.header-menu a {
+    color: #e5e7eb;
+    text-decoration: none;
+}
+
+.header-menu a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+    color: aqua;
+    transform: scale(1.05);
+}
+
+.mission{
+    opacity: 0.6;
+}
+
+.page {
+    padding: 32px 40px 48px;
+    display: flex;
+    justify-content: center;
+}
+
+.project-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.5);
+    padding: 24px 28px 32px;
+    color: #111827;
+}
+
+.project-header {
+    margin-bottom: 10px;
+}
+
+.project-title-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.project-title {
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.project-toolbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.para-list{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Nút */
+.project-actions button{
+    padding: 8px 14px;
+    border-radius: 6px;
+    border: none;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.project-actions button:hover{
+    background: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* Ô tìm kiếm */
+.project-search {
+}
+
+.search-input {
+    width: 260px;
+    max-width: 100%;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #f092e3;
+    box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.3);
+}
+
+.project-table-wrapper {
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.project-table {
+    width: 100%;
+    font-size: 14px;
+}
+
+.project-table thead {
+    background: #111827;
+    color: #f9fafb;
+}
+
+.project-table th {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+.project-table td {
+    padding: 10px 12px;
+    text-align: center;
+}
+
+.project-table tbody tr:hover {
+    background: #f0f7f9;
+}
+
+.table-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-small {
+    padding: 13px 23px;
+    border-radius: 6px;
+    border: none;
+    font-size: 12px;
+    cursor: pointer;
+    color: #ffffff;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.btn-small:active{
+    transform: scale(1.05);
+    box-shadow: 1px 0px 1px 1px rgb(0, 0, 0, 0.2);
+}
+
+.btn-edit {
+    background: #facc15;
+    color: #1f2937;
+}
+
+.btn-delete {
+    background: #ef4444;
+}
+
+.btn-view {
+    background: #2563eb;
+}
+
+/* Phân trang */
+.pagination {
+    margin-top: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 1px;
+}
+
+.page-btn {
+    min-width: 28px;
+    padding: 9px 13px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.page-btn:hover {
+    background: #c7dff4;
+}
+
+.active{
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+.active:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.before{
+    color: #b3b6b7;
+    background: #e5e7eb;
+}
+.before:hover{
+    color: #020617;
+    background: white;
+}
+.before:active{
+    background: #303236;
+    color: #e5e7eb;
+}
+
+.after:hover{
+    color: #020617;
+    background: white;
+}
+.after:active{
+    background: #303236;
+    color: white;
+}
+
+footer{
+    text-align: center;
+    padding-bottom: 1rem;
+}

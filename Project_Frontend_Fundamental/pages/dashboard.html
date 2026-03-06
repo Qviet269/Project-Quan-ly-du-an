@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang nhiệm vụ cá nhân</title>
+    <link rel="stylesheet" href="../css/dashboard.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="header-title">Quản Lý Dự Án</div>
+            <nav class="header-menu">
+                <a href="../pages/dashboard.html">Dự Án</a>
+                <a class="menu-active" href="../pages/product-manager.html">Nhiệm Vụ của tôi</a>
+                <a href="../pages/login.html">Đăng Xuất</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="page-inner">
+            <!-- Phần này NGOÀI card: nền xám, title bên trái, sắp xếp + tìm kiếm bên phải -->
+            <div class="page-top">
+                <h1 class="page-title">Quản lý nhiệm vụ</h1>
+                <div class="tools">
+                    <select class="select" aria-label="Sắp xếp theo">
+                        <option selected>Sắp xếp theo</option>
+                        <option>Độ ưu tiên</option>
+                        <option>Trạng thái</option>
+                        <option>Hạn chót</option>
+                        <option>Tiến độ</option>
+                    </select>
+                    <input type="text" class="search" placeholder="Tìm kiếm nhiệm vụ" />
+                </div>
+            </div>
+
+            <!-- Chỉ card trắng chứa bảng -->
+            <section class="card">
+                <div class="table-title">Danh Sách Nhiệm Vụ</div>
+                <div class="table-wrap">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th class="col-name">Tên Nhiệm Vụ</th>
+                                <th>Độ ưu tiên</th>
+                                <th>Trạng thái</th>
+                                <th>Ngày Bắt Đầu</th>
+                                <th>Hạn Chót</th>
+                                <th>Tiến độ</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="group-row">
+                                <td colspan="6">
+                                    <span class="caret" aria-hidden="true">▼</span>
+                                    <span class="group-name">Xây dựng website thương mại điện tử</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="task-name">Soạn thảo đề cương dự án</td>
+                                <td><span class="tag tag-low">Thấp</span></td>
+                                <td><span class="status">In progress <span class="status-icon">↗</span></span></td>
+                                <td class="date">02 - 24</td>
+                                <td class="date">02 - 27</td>
+                                <td><span class="state state-good">Đúng tiến độ</span></td>
+                            </tr>
+                            <tr>
+                                <td class="task-name">Soạn thảo đề cương dự án</td>
+                                <td><span class="tag tag-mid">Trung bình</span></td>
+                                <td><span class="status">In progress <span class="status-icon">↗</span></span></td>
+                                <td class="date">02 - 24</td>
+                                <td class="date">02 - 27</td>
+                                <td><span class="state state-warn">Có rủi ro</span></td>
+                            </tr>
+                            <tr>
+                                <td class="task-name">Soạn thảo đề cương dự án</td>
+                                <td><span class="tag tag-high">Cao</span></td>
+                                <td><span class="status">Pending <span class="status-icon">↗</span></span></td>
+                                <td class="date">02 - 24</td>
+                                <td class="date">02 - 27</td>
+                                <td><span class="state state-bad">Trễ hạn</span></td>
+                            </tr>
+                            <tr class="group-row">
+                                <td colspan="6">
+                                    <span class="caret" aria-hidden="true">▼</span>
+                                    <span class="group-name">Phát triển ứng dụng di động</span>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="task-name">Lên lịch họp kickoff</td>
+                                <td><span class="tag tag-low">Thấp</span></td>
+                                <td><span class="status">In progress <span class="status-icon">↗</span></span></td>
+                                <td class="date">02 - 24</td>
+                                <td class="date">02 - 27</td>
+                                <td><span class="state state-warn">Có rủi ro</span></td>
+                            </tr>
+                            <tr class="group-row">
+                                <td colspan="6">
+                                    <span class="caret caret-closed" aria-hidden="true">▶</span>
+                                    <span class="group-name">Quản lý dữ liệu khách hàng</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>&copy; 2025 Quản Lý Dự Án Nhóm. All rights reserved.</footer>
+</body>
+</html>

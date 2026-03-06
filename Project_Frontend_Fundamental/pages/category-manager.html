@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chi tiết dự án</title>
+    <link rel="stylesheet" href="../css/category-manager.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="header-title">Quản Lý Dự Án</div>
+        <nav class="header-menu" aria-label="Điều hướng">
+            <a href="../pages/dashboard.html">Dự Án</a>
+            <a class="mission" href="../pages/product-manager.html">Nhiệm vụ của tôi</a>
+            <a href="../pages/login.html">Đăng Xuất</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="project-container">
+            <div class="project-top">
+                <div class="project-meta">
+                    <p class="project-breadcrumb">Quản Lý Dự Án</p>
+                    <h1 class="project-name">Xây dựng website thương mại điện tử</h1>
+                    <p class="project-desc">
+                        Dự án nhằm phát triển một nền tảng thương mại điện tử với các tính năng như giỏ hàng,
+                        thanh toán và quản lý sản phẩm.
+                    </p>
+                </div>
+
+                <aside class="member-panel" >
+                    <div class="member-head">
+                        <h2 class="member-title">Thành viên</h2>
+                        <button class="btn btn-outline" type="button">+ Thêm thành viên</button>
+                    </div>
+
+                    <div class="member-list">
+                        <div class="member">
+                            <div class="avatar avatar-blue" aria-hidden="true">AN</div>
+                            <div class="member-info">
+                                <div class="member-name">An Nguyễn</div>
+                                <div class="member-role">Project owner</div>
+                            </div>
+                        </div>
+
+                        <div class="member">
+                            <div class="avatar avatar-purple" aria-hidden="true">BA</div>
+                            <div class="member-info">
+                                <div class="member-name">Bách Nguyễn</div>
+                                <div class="member-role">Frontend developer</div>
+                            </div>
+                        </div>
+
+                        <button class="icon-btn" type="button" aria-label="Tùy chọn thành viên">…</button>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="task-actions">
+                <button class="btn btn-primary" type="button">+ Thêm nhiệm vụ</button>
+            </div>
+
+            <div class="task-toolbar">
+                <div class="toolbar-left"></div>
+                <div class="toolbar-right">
+                    <select class="select" aria-label="Sắp xếp theo">
+                        <option selected>Sắp xếp theo</option>
+                        <option>Ưu tiên</option>
+                        <option>Hạn chót</option>
+                        <option>Tiến độ</option>
+                    </select>
+                    <input class="search-input" type="text" placeholder="Tìm kiếm nhiệm vụ" />
+                </div>
+            </div>
+
+            <p class="section-title">Danh Sách Nhiệm Vụ</p>
+
+            <div class="task-table-wrapper">
+                <table class="task-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 28%;">Tên Nhiệm Vụ</th>
+                            <th style="width: 14%;">Người Phụ Trách</th>
+                            <th style="width: 10%;">Ưu Tiên</th>
+                            <th style="width: 10%;">Ngày Bắt Đầu</th>
+                            <th style="width: 10%;">Hạn Chót</th>
+                            <th style="width: 10%;">Tiến độ</th>
+                            <th style="width: 18%;">Hành động</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr class="group-row">
+                            <td colspan="7">
+                                <button class="group-toggle" type="button">
+                                    <span class="caret" aria-hidden="true"></span>
+                                    <span class="group-name">To do</span>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="task-name">Soạn thảo đề cương dự án</td>
+                            <td>An Nguyễn</td>
+                            <td><span class="pill pill-low">Thấp</span></td>
+                            <td class="date">02 - 24</td>
+                            <td class="date">02 - 27</td>
+                            <td><span class="pill pill-progress">Đang tiến độ</span></td>
+                            <td>
+                                <div class="table-actions">
+                                    <button class="btn-small btn-edit" type="button">Sửa</button>
+                                    <button class="btn-small btn-delete" type="button">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="task-name">Soạn thảo đề cương dự án</td>
+                            <td>An Nguyễn</td>
+                            <td><span class="pill pill-mid">Trung bình</span></td>
+                            <td class="date">02 - 24</td>
+                            <td class="date">02 - 27</td>
+                            <td><span class="pill pill-todo">Cần làm</span></td>
+                            <td>
+                                <div class="table-actions">
+                                    <button class="btn-small btn-edit" type="button">Sửa</button>
+                                    <button class="btn-small btn-delete" type="button">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="task-name">Soạn thảo đề cương dự án</td>
+                            <td>An Nguyễn</td>
+                            <td><span class="pill pill-high">Cao</span></td>
+                            <td class="date">02 - 24</td>
+                            <td class="date">02 - 27</td>
+                            <td><span class="pill pill-delay">Trì hoãn</span></td>
+                            <td>
+                                <div class="table-actions">
+                                    <button class="btn-small btn-edit" type="button">Sửa</button>
+                                    <button class="btn-small btn-delete" type="button">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="group-row">
+                            <td colspan="7">
+                                <button class="group-toggle" type="button">
+                                    <span class="caret" aria-hidden="true"></span>
+                                    <span class="group-name">In Progress</span>
+                                </button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="task-name">Lên lịch họp kickoff</td>
+                            <td>An Nguyễn</td>
+                            <td><span class="pill pill-mid">Trung bình</span></td>
+                            <td class="date">02 - 24</td>
+                            <td class="date">02 - 27</td>
+                            <td><span class="pill pill-todo">Cần làm</span></td>
+                            <td>
+                                <div class="table-actions">
+                                    <button class="btn-small btn-edit" type="button">Sửa</button>
+                                    <button class="btn-small btn-delete" type="button">Xóa</button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="group-row">
+                            <td colspan="7">
+                                <button class="group-toggle" type="button">
+                                    <span class="caret" aria-hidden="true"></span>
+                                    <span class="group-name">Pending</span>
+                                </button>
+                            </td>
+                        </tr>
+
+                        <tr class="group-row">
+                            <td colspan="7">
+                                <button class="group-toggle" type="button">
+                                    <span class="caret" aria-hidden="true"></span>
+                                    <span class="group-name">Done</span>
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>&copy; 2025 Quản Lý Dự Án Nhóm. All rights reserved.</footer>
+</body>
+</html>

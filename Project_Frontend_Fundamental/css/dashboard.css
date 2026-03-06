@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f3f4f6;
+    color: #111827;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ----- Header ----- */
+.header {
+    background: #111827;
+    color: #e5e7eb;
+    padding: 14px 24px;
+}
+.header-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-title {
+    font-size: clamp(14px, 1.2vw, 18px);
+    font-weight: 600;
+}
+.header-menu {
+    display: flex;
+    gap: clamp(16px, 2vw, 28px);
+    font-size: clamp(13px, 1vw, 15px);
+}
+.header-menu a {
+    color: #e5e7eb;
+    text-decoration: none;
+}
+.header-menu a:hover {
+    text-decoration: underline;
+}
+.menu-active {
+    font-weight: 600;
+}
+
+/* ----- Main: nền xám ----- */
+.page {
+    flex: 1;
+    /* giảm padding-bottom để footer không bị cách xa */
+    padding: clamp(20px, 2.5vw, 36px) clamp(24px, 3vw, 48px) clamp(18px, 2.5vw, 28px);
+}
+.page-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* ----- Phần NGOÀI card: title + sắp xếp + tìm kiếm (trên nền xám) ----- */
+.page-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 20px;
+    /* không có nền trắng, đứng trên nền xám của .page */
+}
+.page-title {
+    font-size: clamp(1.25rem, 1.8vw, 1.75rem);
+    font-weight: 700;
+    color: #111827;
+}
+.tools {
+    display: flex;
+    gap: clamp(10px, 1.2vw, 16px);
+    align-items: center;
+}
+.select,
+.search {
+    font-size: clamp(0.9375rem, 1vw, 1.0625rem);
+    min-height: clamp(40px, 4vw, 48px);
+    padding: 0 clamp(12px, 1.2vw, 16px);
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    background: #ffffff;
+    color: #111827;
+    outline: none;
+}
+.select {
+    min-width: clamp(140px, 12vw, 180px);
+}
+.search {
+    width: clamp(200px, 18vw, 280px);
+}
+.select:focus,
+.search:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* ----- Card trắng (chỉ có bảng) ----- */
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.12);
+    overflow: hidden;
+}
+.table-title {
+    padding: clamp(12px, 1.2vw, 16px) clamp(16px, 1.5vw, 24px);
+    font-size: clamp(14px, 1vw, 16px);
+    font-weight: 700;
+    border-bottom: 1px solid #e5e7eb;
+}
+.table-wrap {
+    overflow-x: auto;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: clamp(12px, 0.9vw, 14px);
+}
+.table thead th {
+    background: #f9fafb;
+    padding: clamp(10px, 1vw, 14px) clamp(8px, 0.8vw, 12px);
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    font-weight: 600;
+}
+.table thead th:first-child,
+.table .col-name {
+    text-align: left;
+    padding-left: clamp(16px, 1.5vw, 24px);
+}
+.table tbody td {
+    padding: clamp(10px, 1vw, 14px) clamp(8px, 0.8vw, 12px);
+    border-bottom: 1px solid #e5e7eb;
+    border-right: 1px solid #e5e7eb;
+    background: #ffffff;
+}
+.table tbody td:first-child {
+    text-align: left;
+    padding-left: clamp(20px, 2vw, 28px);
+}
+.table tbody tr:hover td {
+    background: #f8fafc;
+}
+
+/* ----- Hàng group (dự án) ----- */
+.group-row td {
+    padding: clamp(8px, 0.8vw, 12px) clamp(14px, 1.2vw, 20px) !important;
+    border-right: none;
+}
+.caret {
+    margin-right: 8px;
+    font-size: clamp(10px, 0.8vw, 12px);
+}
+.caret-closed {
+    margin-right: 8px;
+}
+.group-name {
+    font-size: clamp(13px, 1vw, 15px);
+    font-weight: 600;
+}
+
+.task-name {
+    color: #111827;
+}
+.date {
+    color: #2563eb;
+    font-weight: 600;
+}
+.status {
+    color: #374151;
+}
+.status-icon {
+    font-size: 0.85em;
+    margin-left: 4px;
+    opacity: 0.8;
+}
+
+/* ----- Badge ưu tiên ----- */
+.tag {
+    display: inline-block;
+    min-width: clamp(56px, 5vw, 72px);
+    padding: clamp(4px, 0.4vw, 6px) clamp(8px, 0.8vw, 12px);
+    border-radius: 999px;
+    font-size: clamp(11px, 0.85vw, 13px);
+    font-weight: 600;
+    text-align: center;
+    color: #ffffff;
+}
+.tag-low {
+    background: #0ea5e9;
+}
+.tag-mid {
+    background: #f59e0b;
+    color: #fff;
+}
+.tag-high {
+    background: #ef4444;
+}
+
+/* ----- Badge tiến độ ----- */
+.state {
+    display: inline-block;
+    min-width: clamp(70px, 6vw, 96px);
+    padding: clamp(4px, 0.4vw, 6px) clamp(8px, 0.8vw, 12px);
+    border-radius: 999px;
+    font-size: clamp(11px, 0.85vw, 13px);
+    font-weight: 600;
+    text-align: center;
+    color: #ffffff;
+}
+.state-good {
+    background: #22c55e;
+}
+.state-warn {
+    background: #f97316;
+}
+.state-bad {
+    background: #ef4444;
+}
+
+/* ----- Footer ----- */
+footer {
+    background: #111827;
+    color: #e5e7eb;
+    text-align: center;
+    padding: 12px 0;
+    font-size: clamp(12px, 0.9vw, 14px);
+    margin-top: auto;
+}
+
+

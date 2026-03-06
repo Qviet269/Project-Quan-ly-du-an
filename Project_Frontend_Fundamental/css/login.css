@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3f6fb;
+}
+
+.login {
+    width: 533px;
+    max-height: 100%;
+    border-radius: 16px;
+    margin:auto;
+    padding: 40px 56px 32px;
+    background-color: #ffffff;
+    box-shadow: 0 12px 40px rgba(15, 23, 42, 0.15);
+}
+.login h1 {
+    text-align: center;
+    margin-bottom: 28px;
+    font-size: 28px;
+    font-weight: bold;
+}
+.login-form{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.form-group{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.form-control {
+    height: 60px;
+    outline: none;
+    border-radius: 9px;
+    border: 1px solid #e5e7eb;
+    padding: 10px 14px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    background-color: #f9fafb;
+    font-size: 16px;
+}
+.form-control::placeholder {
+    color: #9ca3af;
+    text-align: center;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.4);
+    background-color: #ffffff;
+}
+
+.form-control.error {
+    border-color: #ef4444;
+    box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.2);
+}
+
+.error-text {
+    min-height: 16px;
+    font-size: 12px;
+    color: #ef4444;
+}
+
+.btn {
+    height: 60px;
+    margin-top: 10px;
+    padding: 10px 14px;
+    background: blue;
+    border-radius: 10px;
+    border: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.05s ease, box-shadow 0.15s ease;
+    text-align: center;
+    padding-top: 20px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: linear-gradient(90deg, #1d4ed8, #1e40af);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+    
+}
+.btn:active {
+    transform: translateY(1px);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.register-item{
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 16px;
+}
+
+.register-item a {
+    color: #2563eb;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-item a:hover {
+    text-decoration: underline;
+}
